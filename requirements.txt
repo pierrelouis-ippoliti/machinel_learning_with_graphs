@@ -1,12 +1,11 @@
 ogb
 networkx
-matplotlib
 numpy
 pandas
 torch
 torch-geometric
 requests
 zipfile36
-seaborn
 scipy
-plotly
+matplotlib
+seaborn
