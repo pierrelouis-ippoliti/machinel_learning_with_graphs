@@ -4,8 +4,10 @@ numpy
 pandas
 torch
 torch-geometric
-requests
-zipfile36
+torch-scatter
+torch-sparse
+torch-cluster
+torch-spline-conv
 scipy
 matplotlib
 seaborn
