@@ -11,3 +11,8 @@ torch-spline-conv
 scipy
 matplotlib
 seaborn
+scikit-learn
+requests
+pathlib
+tarfile
+gzip
